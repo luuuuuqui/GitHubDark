@@ -2354,7 +2354,7 @@
   .merge-status-item a[style*="background-color"] {
     background: none !important;
   }
-  :root:not([data-color-mode="light"]) .user-status-circle-badge-container.f5 > .js-user-status-context {
+  :root:not([data-color-mode="light"]) .user-status-circle-badge-container.f5 {
     margin-bottom: 2px;
   }
   /*[[unrounded]]*/
