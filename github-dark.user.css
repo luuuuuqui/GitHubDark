@@ -2080,6 +2080,13 @@
   :is([data-component="AvatarStack"], [data-component="AvatarStack.Body"]) [data-component="Avatar"] {
     mask-image: none !important;
   }
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"],
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"] > button[data-hovercard-type="user"],
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"] [data-component="Avatar"] {
+    border-radius: 4px !important;
+    clip-path: none !important;
+    mask-image: none !important;
+  }
   EOT;
   disabled "Disabled" <<<EOT
   EOT;
