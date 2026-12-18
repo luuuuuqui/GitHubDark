@@ -2077,7 +2077,7 @@
   .AvatarStack .avatar-user:has(> img[width="20"]) {
     border-radius: 4px !important;
   }
-  [data-component="AvatarStack"] [data-component="Avatar"] {
+  :is([data-component="AvatarStack"], [data-component="AvatarStack.Body"]) [data-component="Avatar"] {
     mask-image: none !important;
   }
   EOT;
