@@ -2077,6 +2077,13 @@
   .AvatarStack .avatar-user:has(> img[width="20"]) {
     border-radius: 4px !important;
   }
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"],
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"] > button[data-hovercard-type="user"],
+  [data-component="AvatarStack"][data-shape="circle"] [data-component="AvatarStack.Body"] [data-component="Avatar"] {
+    border-radius: 4px !important;
+    clip-path: none !important;
+    mask-image: none !important;
+  }
   [data-component="AvatarStack"] [data-component="Avatar"] {
     mask-image: none !important;
   }
