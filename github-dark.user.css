@@ -2087,6 +2087,9 @@
   [data-component="AvatarStack"] [data-component="Avatar"] {
     mask-image: none !important;
   }
+  [data-component="AvatarStack"][data-shape="circle"]:not([data-avatar-count="1"]) [data-component="AvatarStack.Body"] > button[data-hovercard-type="user"] {
+    box-shadow: 0 0 0 1px var(--bgColor-default) !important;
+  }
   EOT;
   disabled "Disabled" <<<EOT
   EOT;
