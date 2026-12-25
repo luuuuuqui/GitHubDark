@@ -13,12 +13,19 @@
 </p>
 <h2 align="center">Your eyes will&nbsp;:heart:&nbsp;you.</h2>
 
+> Personal fork of [StylishThemes/GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) with minor visual adjustments:
+>
+> - Adjust bottom margin on the profile status badge wrapper.
+> - Apply rounded corners to avatars in circular assignee stacks when **Unrounded labels and avatars** is enabled.
+> - Restore the separator border between stacked assignee avatars.
+> - Point Stylus auto-updates to this fork.
+
 ![Preview of GitHub Dark](./screenshot.png)
 
 ## Installation
 
 1. Install [Stylus for Firefox](https://addons.mozilla.org/en-US/firefox/addon/styl-us/), [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne) or [Cascadea for Safari](https://cascadea.app/).
-2. Install [github-dark.user.css](https://raw.githubusercontent.com/StylishThemes/GitHub-Dark/master/github-dark.user.css).
+2. Install [github-dark.user.css](https://raw.githubusercontent.com/luuuuuqui/GitHubDark/master/github-dark.user.css).
 3. Set GitHub itself to [dark mode](https://github.com/settings/appearance), the style builds on GitHub's dark theme.
 
 For GitHub Enterprise, add `domain("github.example.com")` to both GitHub `@-moz-document` rules in the installed style. Extensions that use GitHub's CSS variables, like [Refined GitHub](https://github.com/refined-github/refined-github), follow the theme automatically.
